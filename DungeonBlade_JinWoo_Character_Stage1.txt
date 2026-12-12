@@ -1,0 +1,11 @@
+DUNGEONBLADE — STAGE 1: HERO MESH
+
+Included: JinWoo_Stage1.obj + .mtl, a custom assembled stylized 3D mesh with separate named mesh objects/material groups for hair, face, eyes, clothing, armor, gloves and boots. Original fan-inspired design; not ripped from any commercial game/anime.
+
+Unity import:
+1. Copy the JinWoo folder into Assets/Characters/.
+2. Select JinWoo_Stage1.obj in Unity and set Scale Factor to 1 (the model is approximately 2.2 Unity meters tall).
+3. Ensure the .mtl is beside the .obj. Unity may create materials automatically; if not, create Standard/URP Lit materials from the palette in Documentation/model_info.json.
+4. Drag the OBJ into the scene. The model faces -Z in Unity after import may vary by importer; rotate Y by 180 degrees if its face points away from the camera.
+
+Honest status: this is a real polygon mesh, not a collection of Unity primitive GameObjects. It is currently an unrigged static model: no humanoid skeleton, skin weights, facial blendshapes, or animation clips yet. The next character stage should add a rig and animation-ready topology/weights, then test in Unity. This archive is an asset stage, not a complete playable game. Unity Editor was not available here, so import was not editor-tested.
